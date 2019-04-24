@@ -1,3 +1,2 @@
 Welcome to the WeEvent wiki!
-
-you can visit [WeEvent document](https://weeventdoc.readthedocs.io/zh_CN/latest/)
+[WeEvent在线文档](https://weeventdoc.readthedocs.io/zh_CN/latest/)
