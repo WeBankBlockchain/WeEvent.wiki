@@ -7,7 +7,7 @@ More comming soon...
 * 支持通过外部账号发布事件，以及对应的权限控制。
 * 提供嵌入式的SDK，支持在单片机上直接发布事件。第一个版本适配Tiny OS。
 * Processor规则引擎支持用户自定义的Timer Schedule任务。
-* 支持通过区块链的P2P网络传输GB级别的大文件。
+* 支持通过订阅发布的方式传输GB级别的大文件，同时进行区块链存证。
 * 服务集群方案从Nginx + Zookeeper升级为Spring Cloud Gateway + Zookeeper。
 * 支持访问使用国密的区块链节点。
 
