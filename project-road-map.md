@@ -1,15 +1,18 @@
 Comming soon more...
+* 提供嵌入式的SDK，支持在单片机上直接发布事件。第一个版本适配Tiny OS。
+* 将JMS相关的功能从weevent-client.jar出来，独立为weevent-jms.jar。
+* MQTT支持持久化订阅。
 * 提供基于腾讯云的SaaS服务。
 
 ### 2020/03 v1.2.0
-* 提供内置的H2内存数据库支持，快速安装的版本默认使用H2数据库。
-* 事件发布publish接口实现使用异步模型，大幅提升发布事件的TPS。
+* 提供不需要部署服务，直接集成进业务服务的weevent-core.jar。
+* 支持异步接口，大幅提升发布事件的TPS。
 * 支持通过外部账号发布事件，以及对应的权限控制。
-* 提供嵌入式的SDK，支持在单片机上直接发布事件。第一个版本适配Tiny OS。
 * Processor规则引擎支持用户自定义的Timer Schedule任务。
 * 支持通过订阅发布的方式传输GB级别的大文件，同时进行区块链存证。
-* 服务集群方案从Nginx + Zookeeper升级为Spring Cloud Gateway + Zookeeper。
+* 服务集群方案从Nginx + Zookeeper升级为统一网关方案Spring Cloud Gateway + Zookeeper。
 * 支持访问使用国密的区块链节点。
+* 提供内置的H2内存数据库支持，快速安装的版本默认使用H2数据库。
 
 ### 2019/10 v1.1.0
 * 新增Processor模块，支持实时流计算，实现IFTTT规则引擎。
