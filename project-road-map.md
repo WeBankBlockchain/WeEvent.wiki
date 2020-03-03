@@ -3,8 +3,8 @@ More coming soon...
 
 ### 2020/07 v1.3.0
 * 提供嵌入式的SDK，支持在单片机上直接发布事件。第一个版本适配Tiny OS。
-* weevent-client.jar提供异步发布事件的接口。
 * MQTT支持持久化订阅。
+* weevent-client.jar提供异步发布事件的接口。
 * 将文件传输相关的功能从weevent-broker模块分离，独立为weevent-file模块。
 * 将JMS相关的功能从weevent-client.jar分离，独立为weevent-jms.jar。
 
