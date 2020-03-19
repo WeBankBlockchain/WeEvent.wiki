@@ -18,7 +18,7 @@ More coming soon...
 * 支持异步接口，大幅提升发布事件的TPS。
 * 支持通过外部账号发布事件，以及对应账号发布事件的权限控制。
 * 支持通过订阅发布的方式传输GB级别的大文件，只对文件传输事件进行区块链存证，文件内容不上链。
-* 支持集群化部署，从Nginx + Zookeeper方案升级为Spring Cloud Gateway + Zookeeper网关方案。支持服务限流和熔断。
+* 支持集群化部署，从Nginx + Zookeeper方案升级为Spring Cloud Gateway + Zookeeper网关方案。支持服务注册、发现、限流、熔断等。
 * Processor规则引擎支持用户自定义的Timer Schedule任务。
 * 提供内置的H2内存数据库支持，快速安装的版本默认使用H2数据库。
 
